@@ -1,2 +1,3 @@
 # demo-abhiuday
-this is my first repo , I'm learning how to use git &amp; github with their all features.
+This is my first repo , I'm learning how to use git &amp; github with their all features.
+-By Abhiuday P Singh
